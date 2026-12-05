@@ -1,63 +1,31 @@
-<!--
-GitHub profile / ahmetft-dev
-All artwork is locally hosted. No third-party stats or tracking widgets.
-FIELD and AeroGrid are listed by name only. Never add internal details or private links.
--->
+<!-- GitHub profile · ahmetft-dev -->
 
-<p align="center">
-  <img src="./assets/hero.png" width="100%" alt="ahmetft — Computer Engineering Student. Interests: research and development, computer vision, systems and C++." />
-</p>
+# Ahmet Faruk Türkoğlu
 
-<p align="center">
-  <a href="#about">About</a> &nbsp; / &nbsp;
-  <a href="#focus-areas">Focus</a> &nbsp; / &nbsp;
-  <a href="#toolchain">Toolchain</a> &nbsp; / &nbsp;
-  <a href="#approach">Approach</a> &nbsp; / &nbsp;
-  <a href="#selected-work">Selected Work</a>
-</p>
+`Computer Engineering` · `Research & Development`
 
-<a id="about"></a>
+Exploring the intersection of intelligent systems, low-level software and real-world engineering.
 
-<p align="center">
-  <img src="./assets/about.svg" width="100%" alt="About ahmetft: computer engineering student — curious by nature, engineering by method." />
-</p>
+```console
+ahmetft@dev:~$ whoami
 
-I explore the intersection of **software, hardware, and intelligent systems**. I'm particularly interested in understanding how technology works beneath the surface — from low-level code and performance to computer vision and embedded computing.
+Computer Engineering Student
+Ankara Yıldırım Beyazıt University
 
-I enjoy turning an idea into a working prototype, testing the assumptions behind it, and iterating toward better engineering decisions.
+ahmetft@dev:~$ cat interests
 
-<a id="focus-areas"></a>
+  01  Robotics & Autonomous Systems
+  02  Artificial Intelligence
+  03  Computer Vision
+  04  Systems & Embedded Programming
 
-<p align="center">
-  <img src="./assets/focus.svg" width="100%" alt="Focus areas: systems programming, computer vision, robotics and embedded systems." />
-</p>
+ahmetft@dev:~$ cat toolchain
 
-<a id="toolchain"></a>
+  Languages    C · C++ · Python · Java · C#
+  Tools        OpenCV · Qt · CMake · Git
+  Platforms    Linux · macOS
 
-<p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Languages and tools: C, C++, C#, Java, Python, OpenCV, Qt, CMake, Git, React Native, Expo and Supabase." />
-</p>
+ahmetft@dev:~$ _
+```
 
-<a id="approach"></a>
-
-<p align="center">
-  <img src="./assets/process.svg" width="100%" alt="Engineering approach: understand, build and verify." />
-</p>
-
-<a id="selected-work"></a>
-
-<p align="center">
-  <img src="./assets/projects-heading.svg" width="100%" alt="Selected work: two private projects and one public repository." />
-</p>
-
-<p align="center">
-  <img src="./assets/field.svg" width="100%" alt="FIELD — private project." />
-  <img src="./assets/aerogrid.svg" width="100%" alt="AeroGrid — private project." />
-  <a href="https://github.com/ahmetft-dev/PathForge">
-    <img src="./assets/pathforge.svg" width="100%" alt="PathForge — project 003; public repository (planning / pre-alpha)." />
-  </a>
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Stay curious. Build deliberately. ahmetft-dev" />
-</p>
+> Understand deeply. Build deliberately. Verify rigorously.
