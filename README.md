@@ -1,63 +1,93 @@
-<!--
-GitHub profile / ahmetft-dev
-All artwork is locally hosted. No third-party stats or tracking widgets.
-FIELD and AeroGrid are listed by name only. Never add internal details or private links.
--->
+<div align="center">
 
-<p align="center">
-  <img src="./assets/hero.png" width="100%" alt="ahmetft — Computer Engineering Student. Interests: research and development, computer vision, systems and C++." />
-</p>
+# `ahmetft-dev`
 
-<p align="center">
-  <a href="#about">About</a> &nbsp; / &nbsp;
-  <a href="#focus-areas">Focus</a> &nbsp; / &nbsp;
-  <a href="#toolchain">Toolchain</a> &nbsp; / &nbsp;
-  <a href="#approach">Approach</a> &nbsp; / &nbsp;
-  <a href="#selected-work">Selected Work</a>
-</p>
+**COMPUTER ENGINEERING / RESEARCH & DEVELOPMENT**
 
-<a id="about"></a>
+`Robotics` · `Artificial Intelligence` · `Computer Vision` · `Systems`
 
-<p align="center">
-  <img src="./assets/about.svg" width="100%" alt="About ahmetft: computer engineering student — curious by nature, engineering by method." />
-</p>
+</div>
 
-I explore the intersection of **software, hardware, and intelligent systems**. I'm particularly interested in understanding how technology works beneath the surface — from low-level code and performance to computer vision and embedded computing.
+```text
+┌──────────────────────────────────────────────────────────┐
+│  ahmetft-dev :: engineering workspace              [~]  │
+├──────────────────────────────────────────────────────────┤
+│  01  /profile                                           │
+│  02  /research                                          │
+│  03  /toolchain                                         │
+│  04  /methodology                                       │
+└──────────────────────────────────────────────────────────┘
+```
 
-I enjoy turning an idea into a working prototype, testing the assumptions behind it, and iterating toward better engineering decisions.
+### `01` / Profile
 
-<a id="focus-areas"></a>
+```yaml
+user: ahmetft-dev
+role: Computer Engineering Student
+focus: Intelligent Systems & Software Engineering
+approach: Research, Experimentation, Development
+```
 
-<p align="center">
-  <img src="./assets/focus.svg" width="100%" alt="Focus areas: systems programming, computer vision, robotics and embedded systems." />
-</p>
+Exploring the intersection of software, hardware and intelligent systems, with an emphasis on performance, reliability and practical engineering.
 
-<a id="toolchain"></a>
+### `02` / Research
 
-<p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Languages and tools: C, C++, C#, Java, Python, OpenCV, Qt, CMake, Git, React Native, Expo and Supabase." />
-</p>
+| Module | Areas of interest |
+| :--- | :--- |
+| `robotics/` | Autonomous systems, perception, motion planning |
+| `ai/` | Machine learning, efficient inference |
+| `vision/` | Image processing, visual tracking |
+| `systems/` | Low-level software, concurrency, real-time computing |
+| `embedded/` | Hardware–software integration, resource constraints |
 
-<a id="approach"></a>
+<details>
+<summary><b>Expand research map</b></summary>
 
-<p align="center">
-  <img src="./assets/process.svg" width="100%" alt="Engineering approach: understand, build and verify." />
-</p>
+```text
+intelligent_systems/
+├── perception/
+│   ├── computer_vision
+│   └── sensor_processing
+├── intelligence/
+│   ├── machine_learning
+│   └── efficient_inference
+├── autonomy/
+│   ├── motion_planning
+│   └── robotics
+└── foundations/
+    ├── systems_programming
+    ├── real_time_computing
+    └── embedded_systems
+```
 
-<a id="selected-work"></a>
+</details>
 
-<p align="center">
-  <img src="./assets/projects-heading.svg" width="100%" alt="Selected work: two private projects and one public repository." />
-</p>
+### `03` / Toolchain
 
-<p align="center">
-  <img src="./assets/field.svg" width="100%" alt="FIELD — private project." />
-  <img src="./assets/aerogrid.svg" width="100%" alt="AeroGrid — private project." />
-  <a href="https://github.com/ahmetft-dev/PathForge">
-    <img src="./assets/pathforge.svg" width="100%" alt="PathForge — project 003; public repository (planning / pre-alpha)." />
-  </a>
-</p>
+| Layer | Stack |
+| :--- | :--- |
+| Languages | `C` `C++` `C#` `Python` `Java` |
+| Engineering | `OpenCV` `Qt` `CMake` |
+| Development | `Git` `Linux` `macOS` `Windows`|
+| Application | `React Native` `Expo` `Supabase` |
 
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Stay curious. Build deliberately. ahmetft-dev" />
-</p>
+### `04` / Methodology
+
+```cpp
+// Engineering workflow — conceptual model
+while (learning) {
+    understand();
+    prototype();
+    measure();
+    validate();
+    refine();
+}
+```
+
+---
+
+<div align="center">
+
+`ahmetft-dev:~$` **Stay curious. Build deliberately.** `▌`
+
+</div>
